@@ -17,6 +17,12 @@ permalink: /academic/
 * 2023-2026 - Teaching tutor in Technology and Law, First cycle degree programme in Computer Engineering at Alma Mater Studiorum Università di Bologna.
 * 2019-2021 - Teaching tutor in Information Technology and Law, First cycle degree programme in Computer Science and Engineering at Alma Mater Studiorum Università di Bologna.
 
+#### Extra-Institutional Teaching
+
+* 2026 - Teaching instructor in "Predictive Models in Python: Machine Learning" for 360Life Formazione at Iperceramica S.p.a.
+* 2025 - Teaching instructor in "Generative AI and Creativity" for the MOOC "L’esplosione dell’Intelligenza Artificiale" at Università di Urbino.
+
+
 #### Talks
 
 * 2026 - Speaker for the seminar "Learned Multi-Agents and Multi-Agent Learning: From Rewards to Prompts" as part of the Multi-Agent Systems course, second cycle degree programme in Artificial Intelligence at Alma Mater Studiorum Università di Bologna.
